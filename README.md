@@ -4,14 +4,11 @@
 
 ## 下载与安装
 
-两个安装包都用于 Windows 64 位，按你平时从哪里启动游戏选一个。**Steam 玩家不用下载 XGP 包，已装 0.5.6 的也不用更新。**
+**[下载 v0.5.7 玩家端 · Steam / XGP 通用](https://github.com/du926/AbioticFactor-CascadeGuide/releases/download/v0.5.7/CascadeGuide-0.5.7-Setup.exe)**　[更新说明](https://github.com/du926/AbioticFactor-CascadeGuide/releases/tag/v0.5.7)
 
-| 游戏从哪儿装的 | 下载安装包 | 装好后从哪启动 |
-| --- | --- | --- |
-| Steam | [Steam 版 EXE](https://github.com/du926/AbioticFactor-CascadeGuide/releases/download/v0.5.6/CascadeGuide-0.5.6-Setup.exe) | Steam |
-| PC Game Pass（XGP）或微软商店 | [XGP 电脑版 EXE · 测试版](https://github.com/du926/AbioticFactor-CascadeGuide/releases/download/v0.5.6-xgp.1/CascadeGuide-0.5.6-XGP-test-Setup.exe) | Xbox 应用 |
+退出游戏，双击安装包，确认游戏目录。装好后从 Steam 或 Xbox 应用正常启动，进存档按 **M** 打开地图。已装 0.5.6 可以直接升级。
 
-退出游戏，双击下载的 EXE，确认安装目录。看到「安装校验完成」后正常启动游戏，进存档按 **M** 打开地图。首次安装自带 UE4SS。
+支持 Windows 64 位的 Steam、PC Game Pass 和微软商店版。首次安装自带 UE4SS。电脑上两个版本都有时，安装器问是否装到 PC Game Pass，选「是」装 XGP，选「否」装 Steam。
 
 **XGP 没找到游戏？** 在 Xbox 应用里打开游戏安装目录，进入 `Content\AbioticFactor\Binaries\WinGDK`，在安装器里选其中的 `AbioticFactor-WinGDK-Shipping.exe`。不用改文件名。Xbox 主机和云游戏不适用。
 
@@ -22,6 +19,8 @@
 ## 地图
 
 按 **M** 打开地图，点「定位当前任务」跟着黄线走。换楼层、坐电梯或穿过传送门时，看右边的分段路线。橙色路段通常需要自己操作机关或越过障碍。
+
+去做「缸中之脑」支线，在地图里搜「凯莉」或「缸中之脑」。水下遇到锁门，抬头找顶部的洞口。
 
 想去别处，直接在地图上**右键点目的地**。左键拖动，滚轮缩放，中键清空路线。**F4** 开关小地图，小地图上方始终是你面朝的方向。
 
